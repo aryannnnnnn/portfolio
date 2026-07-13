@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="wired">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Full-Stack Engineer</title>
+  <meta name="description" content="Full-stack engineer building production systems and developer tools. Projects, experience, and contact for Your Name." />
+  <link rel="canonical" href="https://yourname.dev/" />
+  <meta name="theme-color" content="#060809" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#cfc7b4" media="(prefers-color-scheme: light)" />
+
+  <!-- open graph / twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourname.dev/" />
+  <meta property="og:title" content="Your Name — Full-Stack Engineer" />
+  <meta property="og:description" content="A node on the wired. Building production systems and developer tools." />
+  <meta property="og:image" content="https://yourname.dev/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your Name — Full-Stack Engineer" />
+  <meta name="twitter:description" content="A node on the wired. Building production systems and developer tools." />
+  <meta name="twitter:image" content="https://yourname.dev/og.png" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/jbm-400.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/chakra-700.woff2" crossorigin />
+
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('world')||'wired')}catch(e){}</script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#top" class="skip">skip to content</a>
+
+  <!-- ===== BOOT ===== -->
+  <div id="boot" class="boot" role="dialog" aria-label="Loading">
+    <div class="boot-inner">
+      <div class="boot-head glitch" id="bootHead"></div>
+      <pre id="bootLog" class="boot-log"></pre>
+      <div class="boot-prog"><div id="bootBar" class="boot-bar"></div></div>
+      <div class="boot-pct" id="bootPct">░░░░░░░░░░░░ 0%</div>
+    </div>
+    <button id="bootSkip" class="boot-skip">[ skip ]</button>
+  </div>
+
+  <!-- ===== FX LAYERS ===== -->
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="fx fx-grain" aria-hidden="true"></div>
+  <div class="fx fx-scan" aria-hidden="true"></div>
+  <div class="fx fx-flicker" aria-hidden="true"></div>
+  <div class="fx fx-vig" aria-hidden="true"></div>
+  <div class="fx-depth" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#top" class="brand">NAVI://yourname<span class="accent">.dev</span></a>
+    <nav class="nav-links">
+      <a href="#about" data-scramble>about</a>
+      <a href="#projects" data-scramble>projects</a>
+      <a href="#experience" data-scramble>experience</a>
+      <a href="#contact" data-scramble>contact</a>
+    </nav>
+    <button id="plainToggle" class="plain-toggle" aria-label="Toggle plain recruiter view">⏭ plain</button>
+    <button id="themeToggle" class="theme-btn" aria-label="Switch world">↔ real world</button>
+  </header>
+
+  <main id="top">
+    <!-- ===== HERO ===== -->
+    <section class="win hero" id="hero" aria-label="Intro">
+      <div class="win-bar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="win-title">NAVI — layer 07</span>
+        <span class="win-flag" id="clock">CONNECTING</span>
+      </div>
+      <div class="win-body hero-body">
+        <div class="hero-content">
+          <span class="chip-label">present day // present time</span>
+          <h1 class="name glitch" data-scramble data-text="Your Name.">Your Name<span class="dot">.</span></h1>
+          <p class="handle">a node on the wired · <b>@yourhandle</b></p>
+
+          <div class="term">
+            <p class="term-status"><i class="led"></i> navi.link: <span class="accent">established</span></p>
+            <p class="term-line">&gt; <span id="typed"></span><span class="cursor">▮</span></p>
+          </div>
+
+          <p class="bio">
+            Full-stack engineer — I build production systems, developer tools,
+            and things that make the hard part feel small. no matter where you go, everyone's connected.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projects" data-scramble>enter →</a>
+            <a class="btn" href="/resume.pdf" data-scramble>resume.pdf</a>
+          </div>
+
+          <div class="social-row">
+            <a class="ico" href="https://github.com/you" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+            <a class="ico" href="https://linkedin.com/in/you" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a class="ico" href="mailto:you@example.com" aria-label="Email">@</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <canvas id="gl" class="gl" aria-hidden="true"></canvas>
+          <p class="gl-cap" id="glCap">// navi.core — signal live</p>
+          <aside class="scan">
+            <p class="scan-cmd">$ trace --self</p>
+            <dl>
+              <dt>EXP</dt><dd>~X years</dd>
+              <dt>NODE</dt><dd>Company / Role</dd>
+              <dt>SIG</dt><dd>Project · N users</dd>
+            </dl>
+            <p class="scan-stack">Go · Python · TS · React · Docker · CI/CD · AWS</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LENS ===== -->
+    <section class="lens" id="about">
+      <p class="sec-label">// why are you here?</p>
+      <h2 class="sec-title glitch" data-scramble data-text="Choose a protocol.">Choose a protocol.</h2>
+      <div class="cards">
+        <a class="card" href="#contact">
+          <span class="card-tag">01 · handshake</span>
+          <h3>Hiring</h3>
+          <p>Decide fast if I fit. Resume, stack, availability.</p>
+          <span class="card-cta">open hiring.brief →</span>
+        </a>
+        <a class="card" href="#projects">
+          <span class="card-tag">02 · packet trace</span>
+          <h3>Engineer</h3>
+          <p>See how I build, debug, and ship. The work.</p>
+          <span class="card-cta">open engineer.trace →</span>
+        </a>
+        <a class="card" href="#experience">
+          <span class="card-tag">03 · memory dump</span>
+          <h3>Explore</h3>
+          <p>Where I've been and what I'm learning now.</p>
+          <span class="card-cta">open story.log →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="win block" id="projects">
+      <div class="win-bar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="win-title">~/projects</span>
+        <span class="win-flag">4 nodes</span>
+      </div>
+      <div class="win-body">
+        <p class="sec-label">// packet trace</p>
+        <h2 class="sec-title glitch" data-scramble data-text="Things I've shipped.">Things I've shipped.</h2>
+        <div class="proj-grid">
+          <article class="proj" style="--c1:#0f8a80;--c2:#04231f">
+            <div class="proj-cover"><span>PROJECT-ONE</span></div>
+            <div class="proj-meta">
+              <h3>project-one <span class="year">2026</span></h3>
+              <p>One-line pitch of what it does and why it matters.</p>
+              <p class="proj-stack">Go · PostgreSQL · Docker</p>
+              <p class="proj-links"><a href="#">live ↗</a><a href="#">code ↗</a></p>
+            </div>
+          </article>
+          <article class="proj" style="--c1:#5a2c8a;--c2:#180a2e">
+            <div class="proj-cover"><span>PROJECT-TWO</span></div>
+            <div class="proj-meta">
+              <h3>project-two <span class="year">2025</span></h3>
+              <p>Another project. Focus on the impact and the hard problem.</p>
+              <p class="proj-stack">React · TypeScript · AWS</p>
+              <p class="proj-links"><a href="#">live ↗</a><a href="#">code ↗</a></p>
+            </div>
+          </article>
+          <article class="proj" style="--c1:#8a3a2c;--c2:#2e0f08">
+            <div class="proj-cover"><span>PROJECT-THREE</span></div>
+            <div class="proj-meta">
+              <h3>project-three <span class="year">2025</span></h3>
+              <p>A tool or experiment. Say what you learned building it.</p>
+              <p class="proj-stack">Python · CI/CD</p>
+              <p class="proj-links"><a href="#">code ↗</a></p>
+            </div>
+          </article>
+          <article class="proj" style="--c1:#2c5a8a;--c2:#08182e">
+            <div class="proj-cover"><span>PROJECT-FOUR</span></div>
+            <div class="proj-meta">
+              <h3>project-four <span class="year">2024</span></h3>
+              <p>Round it out with a fourth. Keep copy tight and specific.</p>
+              <p class="proj-stack">Node · Redis</p>
+              <p class="proj-links"><a href="#">code ↗</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="block" id="skills">
+      <p class="sec-label">// installed protocols</p>
+      <h2 class="sec-title glitch" data-scramble data-text="The stack.">The stack.</h2>
+      <div class="skill-rows">
+        <div class="skill-row"><span class="skill-cat">LANG</span>
+          <div class="skill-chips"><span>Go</span><span>Python</span><span>TypeScript</span><span>JavaScript</span></div></div>
+        <div class="skill-row"><span class="skill-cat">FRONT</span>
+          <div class="skill-chips"><span>React</span><span>Vite</span><span>HTML5</span><span>CSS3</span></div></div>
+        <div class="skill-row"><span class="skill-cat">BACK</span>
+          <div class="skill-chips"><span>Node</span><span>Express</span><span>PostgreSQL</span><span>Redis</span></div></div>
+        <div class="skill-row"><span class="skill-cat">OPS</span>
+          <div class="skill-chips"><span>Docker</span><span>CI/CD</span><span>Ansible</span><span>AWS</span></div></div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="win block" id="experience">
+      <div class="win-bar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="win-title">memory.dump</span>
+        <span class="win-flag">tail -f</span>
+      </div>
+      <div class="win-body">
+        <p class="sec-label">// recovered history</p>
+        <h2 class="sec-title glitch" data-scramble data-text="Where I've been.">Where I've been.</h2>
+        <ol class="timeline">
+          <li><span class="tl-when">2025 — now</span>
+            <div><h3>Role · Company</h3><p>What you own, the stack, one measurable result.</p></div></li>
+          <li><span class="tl-when">2023 — 2025</span>
+            <div><h3>Role · Company</h3><p>Previous role. Impact over responsibilities.</p></div></li>
+          <li><span class="tl-when">2022 — 2023</span>
+            <div><h3>Role · Company</h3><p>Earliest role or an education highlight.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="block contact" id="contact">
+      <p class="sec-label">// open a channel</p>
+      <h2 class="sec-title glitch" data-scramble data-text="Let's connect.">Let's connect.</h2>
+      <p class="contact-sub">Open to roles, collaborations, and interesting problems. no matter where you are, we're already connected.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="mailto:you@example.com" data-scramble>you@example.com</a>
+        <a class="btn" href="/resume.pdf" data-scramble>download resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Your Name · a node on the wired</span>
+    <span class="foot-links">
+      <a href="https://github.com/you" target="_blank" rel="noopener">github</a>
+      <a href="https://linkedin.com/in/you" target="_blank" rel="noopener">linkedin</a>
+    </span>
+    <span class="foot-flag">
+      <button id="soundToggle" class="linklike">🔇 sound: off</button> ·
+      <button id="termToggle" class="linklike">⌨ terminal</button> ·
+      signal: <button id="motionToggle" class="linklike">full</button>
+    </span>
+  </footer>
+
+  <!-- ===== NAVI CONSOLE ===== -->
+  <div class="console" id="console">
+    <div class="console-bar"><span class="live">navi</span><span>· talk to the machine · type 'help'</span><span class="navi-meter" id="naviMeter"></span></div>
+    <div class="console-out" id="consoleOut"></div>
+    <div class="console-in">
+      <span class="prompt">you@wired:~$</span>
+      <input id="consoleInput" autocomplete="off" spellcheck="false" aria-label="Talk to NAVI" placeholder="ask navi something…" />
+    </div>
+  </div>
+
+  <script src="webgl.js"></script>
+  <script src="glitch.js"></script>
+  <script src="audio.js"></script>
+  <script src="main.js"></script>
+  <script src="navi.js"></script>
+  <script src="terminal.js"></script>
+  <script src="layers.js"></script>
+  <script src="ambient.js"></script>
+  <script src="choreo.js"></script>
+  <script src="cursor.js"></script>
+  <script src="contextmenu.js"></script>
+</body>
+</html>

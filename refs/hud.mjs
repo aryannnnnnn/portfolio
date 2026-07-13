@@ -1,0 +1,15 @@
+import { chromium } from 'playwright';
+const url='http://localhost:8791/index.html';
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--ignore-gpu-blocklist']});
+const p=await b.newPage({viewport:{width:1240,height:820}});
+await p.goto(url,{waitUntil:'networkidle'});
+await p.evaluate(()=>{try{localStorage.setItem('booted','1')}catch(e){}});
+await p.reload({waitUntil:'networkidle'});
+await p.waitForTimeout(1000);
+const top = await p.evaluate(()=>document.querySelector('.layer-hud').textContent);
+await p.evaluate(()=>document.getElementById('projects').scrollIntoView({behavior:'instant'}));
+await p.waitForTimeout(500);
+const proj = await p.evaluate(()=>document.querySelector('.layer-hud').textContent);
+await p.screenshot({path:'refs/wake-main.png'});
+console.log('HUD at top:', top, '| HUD at projects:', proj);
+await b.close();

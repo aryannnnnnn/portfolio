@@ -1,0 +1,18 @@
+import { chromium } from 'playwright';
+const url='http://localhost:8791/index.html';
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--ignore-gpu-blocklist']});
+const errs=[]; const p=await b.newPage({viewport:{width:1240,height:820}});
+p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{if(m.type()==='error')errs.push(m.text());});
+await p.goto(url,{waitUntil:'networkidle'});
+await p.evaluate(()=>{try{localStorage.setItem('booted','1')}catch(e){}});
+await p.reload({waitUntil:'networkidle'});
+await p.waitForTimeout(1200);
+const name=await p.evaluate(()=>getComputedStyle(document.querySelector('.name')).fontFamily);
+const ready=await p.evaluate(()=>document.fonts.check('700 40px "Chakra Petch"') && document.fonts.check('400 15px "JetBrains Mono"'));
+await p.screenshot({path:'refs/batch-normal.png'});
+await p.click('#plainToggle'); await p.waitForTimeout(500);
+await p.screenshot({path:'refs/batch-plain.png', fullPage:true});
+console.log('name font:', name);
+console.log('fonts loaded:', ready);
+console.log('errors:', errs.length?errs:'none');
+await b.close();

@@ -1,0 +1,15 @@
+import { chromium } from 'playwright';
+const url='http://localhost:8791/index.html';
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--ignore-gpu-blocklist']});
+const errs=[]; const p=await b.newPage({viewport:{width:1280,height:820}});
+p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{if(m.type()==='error')errs.push(m.text());});
+await p.goto(url,{waitUntil:'networkidle'});
+await p.evaluate(()=>{try{localStorage.setItem('booted','1')}catch(e){}});
+await p.reload({waitUntil:'networkidle'});
+await p.waitForTimeout(800);
+await p.evaluate(()=>window.NAVI.trace());
+await p.waitForTimeout(1600);
+const lines=await p.evaluate(()=>[...document.querySelectorAll('#consoleOut .navi')].map(n=>n.textContent).filter(t=>/trace|node|screen|locale|see you/.test(t)));
+console.log('trace output:'); lines.forEach(l=>console.log('  '+l));
+console.log('errors:',errs.length?errs:'none');
+await b.close();

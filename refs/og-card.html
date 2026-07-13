@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face { font-family:"Chakra Petch"; font-weight:700; src:url("../fonts/chakra-700.woff2") format("woff2"); }
+@font-face { font-family:"JBM"; font-weight:400; src:url("../fonts/jbm-400.woff2") format("woff2"); }
+@font-face { font-family:"JBM"; font-weight:700; src:url("../fonts/jbm-700.woff2") format("woff2"); }
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:630px;background:#060809;color:#cde0dc;font-family:"JBM",monospace;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:radial-gradient(#16262b 1.4px,transparent 1.6px);background-size:30px 30px;opacity:.5}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 3px,rgba(0,0,0,.25) 3px 4px)}
+.wrap{position:relative;padding:70px 72px;height:100%;display:flex;flex-direction:column;justify-content:center}
+.chip{align-self:flex-start;border:1px solid #2fe3d6;color:#2fe3d6;padding:7px 14px;font-size:16px;letter-spacing:4px;text-transform:uppercase;margin-bottom:26px}
+.name{font-family:"Chakra Petch",sans-serif;font-weight:700;font-size:118px;line-height:.92;letter-spacing:-2px;color:#f0faf7;text-shadow:-2px 0 rgba(255,46,110,.6),2px 0 rgba(47,227,214,.6)}
+.dot{color:#2fe3d6}
+.sub{font-size:26px;color:#93aca7;margin-top:22px}
+.sub b{color:#2fe3d6;font-weight:400}
+.row{position:absolute;left:72px;bottom:60px;font-size:20px;color:#6d817e;letter-spacing:1px}
+.foot{position:absolute;right:72px;bottom:60px;font-size:18px;color:#2fe3d6;letter-spacing:2px}
+.led{display:inline-block;width:10px;height:10px;border-radius:50%;background:#2fe3d6;box-shadow:0 0 12px #2fe3d6;margin-right:8px;vertical-align:middle}
+</style></head><body>
+  <div class="grid"></div>
+  <div class="wrap">
+    <span class="chip">present day // present time</span>
+    <div class="name">Your Name<span class="dot">.</span></div>
+    <div class="sub">Full-Stack Engineer · a node on the wired · <b>@yourhandle</b></div>
+  </div>
+  <div class="row"><span class="led"></span>Go · Python · TypeScript · React · Docker · CI/CD · AWS</div>
+  <div class="foot">NAVI://yourname.dev</div>
+  <div class="scan"></div>
+</body></html>
